@@ -1,0 +1,45 @@
+# Yurii Tseplitskiy
+
+Machine Learning Engineer in Lviv, Ukraine. Two years of experience in computer vision, NLP, LLM evaluation and AI agents.
+
+[Email](mailto:yura05032004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yurii-tseplitskiy-4a743927a/) · [Hugging Face](https://huggingface.co/Gepe55o)
+
+## Projects
+
+**AI agents and LLM evaluation**
+
+| Project | What it is for | Result |
+|---|---|---|
+| [Lapathon](https://github.com/YuriiTseplitskyi/Lapathon) | Agent that turns public-registry data into a graph and finds corruption risks. Team of three; my part is the agent. | 3rd place, LAPATHON 2026, National Anti-Corruption Bureau of Ukraine track |
+| [customer-support-eval](https://github.com/YuriiTseplitskyi/customer-support-eval) | Generates support dialogues with known flaws and checks how well a council of LLM judges finds them. | 495 dialogues with known ground truth, 13 judge calls per dialogue |
+| [agent-skills](https://github.com/YuriiTseplitskyi/agent-skills) | Skills for coding agents: chat review, usage limits, a council for decisions, experiment storage. | Tested in Claude Code and Codex |
+| [agent-chat-manager](https://github.com/YuriiTseplitskyi/agent-chat-manager) | One chat that starts, follows and reports on task chats. | Tested in Claude Code and Codex |
+| [agent-scheduled-tasks](https://github.com/YuriiTseplitskyi/agent-scheduled-tasks) | Recipes for agent tasks that run on a schedule. | Five recipes |
+
+**NLP and computer vision**
+
+| Project | What it is for | Result |
+|---|---|---|
+| [sentiment-fine-tuning](https://github.com/YuriiTseplitskyi/sentiment-fine-tuning) | Compares ways to fine-tune a small transformer for tweet sentiment. | Prompt tuning scored highest, accuracy 0.919 on 828 tweets. 71.5% of them were also in the training data, so a clean split is now included |
+| [mountain-ner-and-satellite-matching](https://github.com/YuriiTseplitskyi/mountain-ner-and-satellite-matching) | Finds mountain names in text; matches satellite images of one place from different dates. | F1 0.905 on 22,110 sentences (word level). SIFT aligned all 5 image pairs, ORB 3 of 5 |
+
+**Teaching and course work**
+
+| Project | What it is for | Result |
+|---|---|---|
+| [feature-selection](https://github.com/YuriiTseplitskyi/feature-selection) | Workshop I gave at the Data Science Club, Lviv Polytechnic: notebook, slides, homework. | Scaling raised F1 from 0.831 to 0.945 on 54 test wines; no selection method beat that |
+| [imdb-spark-project](https://github.com/YuriiTseplitskyi/imdb-spark-project) | Questions about films answered with PySpark on the full IMDb tables. Team of five. | 30 questions, 6 of them mine |
+
+Each project page says how to run it, how to test it and what its numbers were measured on.
+
+## Awards
+
+- SKELAR x mono AI Competition 2026: semifinal winner, top 10 in the final
+- LAPATHON 2026: 3rd place, National Anti-Corruption Bureau of Ukraine track
+- INT20H Hackathon 2025: winner
+
+## Skills
+
+- **Machine learning:** computer vision (detection, segmentation), NLP, LLM evaluation, AI agents, prompt compression, anomaly detection, clustering, classification, regression, forecasting, data quality
+- **Frameworks and models:** Python, PyTorch, YOLO, SegFormer, scikit-learn, Hugging Face, LlamaIndex, LangGraph, LLMLingua, pandas, NumPy
+- **Tools:** Git, Docker, CI/CD, Linux, Raspberry Pi, DepthAI, GCP, Azure, PostgreSQL, MySQL, SQLAlchemy, Elasticsearch, OpenAI API, Gemini API, MCP, Claude Code, Copilot Studio, Langfuse, Pydantic, Label Studio, Blender
