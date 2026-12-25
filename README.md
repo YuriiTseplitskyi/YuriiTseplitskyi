@@ -59,4 +59,4 @@ Each project page says how to run it and what its numbers were measured on.
 
 - **Machine learning:** computer vision (detection, segmentation), NLP, LLM evaluation, AI agents, prompt compression, anomaly detection, clustering, classification, regression, forecasting, data quality
 - **Frameworks and models:** Python, PyTorch, YOLO, SegFormer, scikit-learn, Hugging Face, LlamaIndex, LangGraph, LLMLingua, pandas, NumPy
-- **Tools:** Git, Docker, CI/CD, Linux, Raspberry Pi, DepthAI, GCP, Azure, PostgreSQL, MySQL, SQLAlchemy, Elasticsearch, OpenAI API, Gemini API, MCP, Claude Code, Copilot Studio, Langfuse, Pydantic, Label Studio, Blender
+- **Tools:** Git, Docker, CI/CD, Linux, Raspberry Pi, DepthAI, GCP, Azure, SQL, NoSQL, PostgreSQL, MySQL, SQLAlchemy, Elasticsearch, OpenAI API, Gemini API, MCP, Claude, Claude Code, Codex, Copilot Studio, Langfuse, Pydantic, Label Studio, Blender
