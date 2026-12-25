@@ -17,6 +17,13 @@ Machine Learning Engineer in Lviv, Ukraine. Two years of experience in computer 
 | [agent-chat-manager](https://github.com/YuriiTseplitskyi/agent-chat-manager) | One chat that starts, follows and reports on task chats. | Tested in Claude Code and Codex | `AI agents` `Claude Code` `Codex` `Notion` |
 | [agent-scheduled-tasks](https://github.com/YuriiTseplitskyi/agent-scheduled-tasks) | Recipes for agent tasks that run on a schedule. | Five recipes | `AI agents` `Claude Code` `Automation` |
 
+**Machine learning on tabular data**
+
+| Project | What it is for | Result | Tags |
+|---|---|---|---|
+| [card-fraud-detection](https://github.com/YuriiTseplitskyi/card-fraud-detection) | Finds fraudulent users from their card payments. Team of three; I made the final model, the family ablation and the leakage audit. | Semifinal winner, SKELAR x mono AI Competition 2026. Nested F1 0.733 on 395,381 users; some features also count test users, so a live score would probably be lower | `LightGBM` `scikit-learn` `Fraud detection` `Synthetic data` `Python` |
+| [listing-price-advisor](https://github.com/YuriiTseplitskyi/listing-price-advisor) | Suggests a price for a second-hand listing and refuses when the evidence is weak. Team of three; most of the app is mine. | Top 10 in the final, SKELAR x mono AI Competition 2026 | `LightGBM` `FastAPI` `Vector search` `SHAP` `Synthetic data` `Python` |
+
 **NLP**
 
 | Project | What it is for | Result | Tags |
