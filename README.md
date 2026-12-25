@@ -11,7 +11,7 @@ Machine Learning Engineer in Lviv, Ukraine. Two years of experience in computer 
 | Project | What it is for | Result | Tags |
 |---|---|---|---|
 | [Lapathon](https://github.com/YuriiTseplitskyi/Lapathon) | Agent that turns public-registry data into a graph and finds corruption risks. Team of three; my part is the agent. | 3rd place, LAPATHON 2026, National Anti-Corruption Bureau of Ukraine track | `LangGraph` `Neo4j` `FastAPI` `AI agents` `Python` |
-| [customer-support-agent](https://github.com/YuriiTseplitskyi/customer-support-agent) | The support agent itself: answers from account data and policies, and hands risky dialogues to a person. Team of two; both agents and the interface are mine. | Offline demo without an API key | `LangGraph` `LangChain` `OpenAI API` `Streamlit` `Python` |
+| [customer-support-agent](https://github.com/YuriiTseplitskyi/customer-support-agent) | The support agent itself: answers from account data and policies, and hands risky dialogues to a person. Team of two; both agents and the interface are mine. | HTTP API and web UI in Docker, can be tried without a key; 163 tests | `LangGraph` `FastAPI` `OpenAI API` `Docker` `Python` |
 | [customer-support-eval](https://github.com/YuriiTseplitskyi/customer-support-eval) | Tests the judges, not the agent: generates support dialogues with known flaws and checks how well a council of LLM judges finds them. | 495 dialogues with known ground truth, 13 judge calls per dialogue | `LLM evaluation` `Synthetic data` `OpenAI API` `Pydantic` `Python` |
 
 **Machine learning on tabular data**
